@@ -183,9 +183,6 @@ I’m a computer science student in Pune. I build Java backends and React interf
 <a name="activity"></a>
 <h3><code>ronak@github ~ $ gh stats --year</code></h3>
 
-<!-- FIRST-RUN -->
-<p><a href="https://github.com/Ronak0777?tab=overview">View my GitHub contributions</a></p>
-<!-- ARTWORK
 <table>
 <tr>
 <td align="center" valign="top"><img src="./github-stats.svg" width="425" alt="Public GitHub repositories, stars and followers" /></td>
@@ -212,9 +209,6 @@ I’m a computer science student in Pune. I build Java backends and React interf
 <h3><code>ronak@github ~ $ ./snake --eat-commits --dark-mode</code></h3>
 
 <img src="./contrib-snake.svg" width="860" alt="Animated snake crossing my GitHub activity" />
-
-ARTWORK -->
-<!-- END-FIRST-RUN -->
 
 <br>
 <a name="connect"></a>
