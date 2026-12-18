@@ -219,6 +219,6 @@ I’m a computer science student in Pune. I build Java backends and React interf
 <p><a href="https://www.linkedin.com/in/ronak-jain-859769238"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a> &nbsp; <a href="https://ronak-jain-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-623EA7?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a> &nbsp; <a href="https://github.com/Ronak0777"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a></p>
 
 <br>
-<sub>Built with <a href="./scripts">Python</a> · Updated daily by GitHub Actions · Profile design adapted from <a href="https://github.com/Harshal844600/Harshal844600">Harshal Vidhate</a></sub>
+
 
 </div>
